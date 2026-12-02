@@ -28,8 +28,10 @@ layout: default
 <section class="fluke-features" aria-labelledby="fluke-features-title">
   <h2 id="fluke-features-title">How it works</h2>
   <div class="fluke-grid">
-    <a href="{{ '/preamp/' | relative_url }}">Preamp Gain &amp; Clipping <span aria-hidden="true">↗</span></a>
-    <a href="{{ '/cab-convolution/' | relative_url }}">Cab Convolution <span aria-hidden="true">↗</span></a>
+    <a href="{{ '/preamp/' | relative_url }}">Preamp Gain &amp; Clipping <span aria-hidden="true"></span></a>
+    <a href="{{ '/cab-convolution/' | relative_url }}">Cab Convolution <span aria-hidden="true"></span></a>
+    <a href="{{ '/vision/' | relative_url }}">Vision</a>
+    <a href="{{ '/fuzzer/' | relative_url }}">Fuzzer</a>
   </div>
 </section>
 
