@@ -26,7 +26,7 @@ layout: default
 </div>
 
 <section class="fluke-features" aria-labelledby="fluke-features-title">
-  <h2 id="fluke-features-title">Features</h2>
+  <h2 id="fluke-features-title">How it works</h2>
   <div class="fluke-grid">
     <a href="{{ '/preamp/' | relative_url }}">Preamp Gain &amp; Clipping <span aria-hidden="true">↗</span></a>
     <a href="{{ '/cab-convolution/' | relative_url }}">Cab Convolution <span aria-hidden="true">↗</span></a>

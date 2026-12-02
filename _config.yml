@@ -22,8 +22,8 @@ title: Black Lab DSP - Fluke! - Amp Sim Plug-in
 email: colepenoyerr@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
 
-  A development journal for Fluke, a guitar amp simulator built with JUCE.
-  Follow the signal path, design decisions, and experiments behind the plug-in.
+  Built out of curiosity, a love for guitar amplifiers,
+  and an interest in what makes them sound the way they do.
 
 baseurl: "/BlackLabDSPWeb"
 url: "https://colepenoyer.github.io" # the base hostname & protocol for your site, e.g. http://example.com
