@@ -29,6 +29,11 @@ baseurl: "/BlackLabDSPWeb"
 url: "https://colepenoyer.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  colepenoyer
 
+header_pages:
+  - about.markdown
+  - demos.md
+  - features.md
+
 # Build settings
 theme: minima
 plugins:
