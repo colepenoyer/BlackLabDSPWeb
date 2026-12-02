@@ -1,0 +1,182 @@
+---
+---
+
+@import "minima";
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: #111925;
+  color: #dce4ee;
+}
+
+.site-header {
+  background: #151f2e;
+  border-top-color: #6885a5;
+  border-bottom-color: #2b394b;
+}
+
+.site-footer,
+.post-content hr {
+  border-color: #2b394b;
+}
+
+.site-title,
+.site-title:visited,
+.site-nav .page-link {
+  color: #edf2f8;
+}
+
+.post-meta,
+.footer-col-wrapper {
+  color: #aab8c9;
+}
+
+a,
+a:visited {
+  color: #a4c7ef;
+}
+
+a:hover {
+  color: #e2efff;
+}
+
+blockquote {
+  color: #b2c0d1;
+  border-left-color: #3c5068;
+}
+
+pre,
+code,
+.highlight {
+  background: #1b2839;
+  border-color: #34465c;
+}
+
+@media screen and (max-width: 600px) {
+  .site-nav {
+    background: #151f2e;
+    border-color: #2b394b;
+  }
+
+  .site-nav .menu-icon > svg path {
+    fill: #dce4ee;
+  }
+}
+
+.fluke-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid #3b4656;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #1f2d40, #10151d 75%);
+}
+
+.fluke-hero h1 {
+  margin: 0 0 0.75rem;
+  color: #faf5eb;
+  font-size: clamp(3.75rem, 10vw, 7rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.075em;
+}
+
+.fluke-hero p {
+  max-width: 38ch;
+  margin: 0;
+  color: #c7d2df;
+  line-height: 1.65;
+}
+
+.fluke-faceplate {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 0.5rem;
+  padding: 1.2rem 0.6rem;
+  border: 1px solid #4f473c;
+  border-top: 3px solid #d6ac6e;
+  border-radius: 8px;
+  background: repeating-linear-gradient(0deg, #17191d 0 2px, #1d2024 2px 4px);
+  box-shadow: 0 12px 24px #0006;
+}
+
+.fluke-faceplate span {
+  width: clamp(1.5rem, 5vw, 2.75rem);
+  aspect-ratio: 1;
+  border: 1px solid #68615a;
+  border-radius: 50%;
+  background:
+    linear-gradient(#e6bd80, #e6bd80) center 15% / 2px 25% no-repeat,
+    radial-gradient(circle at 35% 30%, #45474b, #17181b 75%);
+  box-shadow: 0 3px 5px #0009;
+  transform: rotate(-35deg);
+}
+
+.fluke-faceplate span:nth-child(2) { transform: rotate(25deg); }
+.fluke-faceplate span:nth-child(3) { transform: rotate(65deg); }
+
+.fluke-demos,
+.fluke-features {
+  margin-top: 2rem;
+}
+
+.fluke-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.fluke-grid a {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #34465c;
+  border-radius: 10px;
+  background: #172233;
+  color: #edf2f8;
+  font-weight: 600;
+}
+
+.fluke-grid a span {
+  color: #d6ac6e;
+}
+
+.fluke-grid a:hover,
+.fluke-grid a:focus-visible {
+  border-color: #d6ac6e;
+  background: #1c2a3d;
+}
+
+@media (max-width: 600px) {
+  .fluke-hero,
+  .fluke-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fluke-faceplate {
+    max-width: 16rem;
+  }
+}
+
+
+.fluke-photo {
+  display: block;
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+  justify-self: center;
+  border-radius: 12px;
+}
+
+.fluke-hero:not(:has(.fluke-photo)) {
+  grid-template-columns: 1fr;
+}
+
+
+
