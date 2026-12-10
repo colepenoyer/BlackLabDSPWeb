@@ -33,3 +33,16 @@ Here's what the guitar sounds like plugged directly into the audio interface, wi
 
 
 
+## Vision in Action
+
+Here's a look at Vision while playing through Fluke. The real-time spectrum analyzer (RTA) displays the frequency content of the signal, while the oscilloscope shows the shape of the waveform as I play.
+
+<video controls playsinline preload="auto" style="width: 100%; border-radius: 8px;">
+  <source src="{{ '/assets/videos/vision.mp4' | relative_url }}" type="video/mp4">
+</video>
+
+[More about how Vision works]({{ '/vision/' | relative_url }})
+
+
+
+
