@@ -19,11 +19,18 @@ layout: default
 {% endif %}
 </section>
 
+
 <div class="fluke-demos fluke-grid">
   <a href="{{ '/demos/' | relative_url }}">
     Demos <span aria-hidden="true">→</span>
   </a>
+  <a href="{{ '/downloads/' | relative_url }}">
+    Download Fluke <span aria-hidden="true">↓</span>
+  </a>
 </div>
+
+
+
 
 <section class="fluke-features" aria-labelledby="fluke-features-title">
   <h2 id="fluke-features-title">How it works</h2>
@@ -32,6 +39,8 @@ layout: default
     <a href="{{ '/cab-convolution/' | relative_url }}">Cab Convolution <span aria-hidden="true"></span></a>
     <a href="{{ '/vision/' | relative_url }}">Vision</a>
     <a href="{{ '/fuzzer/' | relative_url }}">Fuzzer</a>
+    <a href="{{ '/phaser/' | relative_url }}">Phaser</a>
+    <a href="{{ '/signal-flow/' | relative_url }}">Signal Flow</a>
   </div>
 </section>
 
